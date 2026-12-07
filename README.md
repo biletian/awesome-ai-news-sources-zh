@@ -1,32 +1,56 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-  <img alt="Awesome AI News Sources（中文）· 知一刻" src="assets/banner-light.jpg">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+    <img alt="Awesome AI News Sources（中文）· 知一刻" src="assets/banner-light.jpg" width="100%">
+  </picture>
+</p>
 
-# Awesome AI News Sources（中文）
+<h1 align="center">Awesome AI News Sources（中文）</h1>
 
+<p align="center">
 <!-- BADGE:START -->
 [![sources](https://img.shields.io/badge/sources-176-2ea44f)](#信源--sources)
 <!-- BADGE:END -->
+  <a href="https://zhiyike.cn/"><img src="https://img.shields.io/badge/Live_Desk-zhiyike.cn-C8252C?style=flat-square" alt="zhiyike.cn"></a>
+  <a href="https://github.com/biletian/zhiyike-connect"><img src="https://img.shields.io/badge/MCP_Server-zhiyike--connect-16171C?style=flat-square" alt="zhiyike-connect"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0_1.0-lightgrey?style=flat-square" alt="CC0 License"></a>
+</p>
 
-**中文** | [English](#english)
+<p align="center">
+  <strong>中文</strong> · <a href="#english">English</a> · <a href="#分类速览--overview">分类速览</a> · <a href="#直接订阅--subscribe">直接订阅</a> · <a href="https://zhiyike.cn/">访问知一刻 v4.0 ↗</a>
+</p>
 
-精选值得每天读的 AI 资讯信源：官方博客与模型厂商、X 账号、中英文媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频、政策监管。每个源一行：名称、链接、更新频率、语言、一句为什么值得看。
+---
 
-这些源我们每天在读，读完合成「一事一卡」 → [zhiyike.cn](https://zhiyike.cn)
+精选值得每天读的 **176+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
+
+> 这些信源我们每天都在读，经核实与 72 小时跨天去重后合成为 **「一事一卡」** → **[zhiyike.cn](https://zhiyike.cn)**
 
 <a id="english"></a>
-A curated list of AI news sources worth reading every day: official blogs and labs, X accounts, Chinese and English media, newsletters, research, open-source tools, communities, podcasts, and policy. One line per source: name, link, update frequency, language, and why it is worth reading.
+A curated directory of **176+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
 
-We read these sources every day and turn them into one card per event → [zhiyike.cn](https://zhiyike.cn)
+> We read these sources daily and synthesize verified events into **one card per event** → **[zhiyike.cn](https://zhiyike.cn)**
 
-## 知一刻 · Zhiyike
+## ✨ 知一刻 v4.0 · Zhiyike Live Desk
 
-> **AI 资讯，一事一卡** · AI news, one card per event → **[zhiyike.cn](https://zhiyike.cn)**
+> **AI 资讯，一事一卡 · 为个人判断服务，不制造热点** → **[zhiyike.cn](https://zhiyike.cn)**
 
-<img alt="知一刻首页 · Zhiyike home" src="assets/home.png" width="100%">
+<table>
+  <tr>
+    <td width="50%">
+      <strong>📰 今日动态 · 轻画廊首页</strong><br>
+      每天核实合并的一手 AI 热点，保留全部原始信源。<br><br>
+      <img alt="知一刻 v4.0 首页 · Zhiyike home" src="assets/home.png" width="100%">
+    </td>
+    <td width="50%">
+      <strong>📅 每日日报 · 月历回溯 &amp; 分享卡</strong><br>
+      每天早 8 点定格一期，支持一键保存微信/小红书分享图。<br><br>
+      <img alt="知一刻 v4.0 日报 · Zhiyike daily" src="assets/daily.png" width="100%">
+    </td>
+  </tr>
+</table>
 
-**相关仓库 · Related**：[biletian/zhiyike-connect](https://github.com/biletian/zhiyike-connect) — 知一刻主仓：MCP / Skill / RSS 接入 · Zhiyike main repo: MCP, Skill & RSS access
+**相关主仓 · Related**：[biletian/zhiyike-connect](https://github.com/biletian/zhiyike-connect) — 知一刻主仓：免费只读 MCP / Skill / RSS 接入（零密钥）· Main repo for remote MCP, Skill & RSS access.
 
 ## 分类速览 · Overview
 
