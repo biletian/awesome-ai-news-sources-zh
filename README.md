@@ -9,7 +9,7 @@
 
 <p align="center">
 <!-- BADGE:START -->
-[![sources](https://img.shields.io/badge/sources-176-2ea44f)](#信源--sources)
+[![sources](https://img.shields.io/badge/sources-186-2ea44f)](#信源--sources)
 <!-- BADGE:END -->
   <a href="https://zhiyike.cn/"><img src="https://img.shields.io/badge/Live_Desk-zhiyike.cn-C8252C?style=flat-square" alt="zhiyike.cn"></a>
   <a href="https://github.com/biletian/zhiyike-connect"><img src="https://img.shields.io/badge/MCP_Server-zhiyike--connect-16171C?style=flat-square" alt="zhiyike-connect"></a>
@@ -22,12 +22,12 @@
 
 ---
 
-精选值得每天读的 **176+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
+精选值得每天读的 **186+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
 
 > 这些信源我们每天都在读，经核实与 72 小时跨天去重后合成为 **「一事一卡」** → **[zhiyike.cn](https://zhiyike.cn)**
 
 <a id="english"></a>
-A curated directory of **176+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
+A curated directory of **186+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
 
 > We read these sources daily and synthesize verified events into **one card per event** → **[zhiyike.cn](https://zhiyike.cn)**
 
@@ -63,22 +63,23 @@ A curated directory of **176+ high-signal AI news sources** worth reading every 
 <!-- OVERVIEW:START -->
 | 分类 Category | 源数量 Sources |
 |---|---|
-| 官方博客/模型厂商 · Official blogs & labs | 47 |
-| X 账号 · X accounts | 28 |
+| 官方博客/模型厂商 · Official blogs & labs | 50 |
+| X 账号 · X accounts | 31 |
 | 中文媒体 · Chinese media | 21 |
 | 英文媒体 · English media | 22 |
 | Newsletter · Newsletters | 19 |
 | 研究/论文 · Research & papers | 9 |
-| 开源/工具 · Open source & tools | 9 |
-| 社区聚合 · Communities & aggregators | 9 |
+| 开源/工具 · Open source & tools | 11 |
+| 社区聚合 · Communities & aggregators | 11 |
 | 播客/视频 · Podcasts & video | 6 |
 | 政策监管 · Policy & regulation | 6 |
-| **合计 Total** | **176** |
+| **合计 Total** | **186** |
 <!-- OVERVIEW:END -->
 
 ## 直接订阅 · Subscribe
 
-- **RSS:** <https://zhiyike.cn/rss.xml>
+- **RSS（完整图文版 · Full-text with covers & bullet takeaways）:** <https://zhiyike.cn/rss.xml>
+- **官方文档库（8 家大厂 · 11 册完整双语手册 · Official Docs Library）:** <https://zhiyike.cn/>
 - **MCP:** `https://zhiyike.cn/mcp` · Streamable HTTP · 只读、免 API key / read-only, no API key
 
 ```json
@@ -113,6 +114,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/) | 博客 | 每天 | 英文 | Bedrock/SageMaker 实践与发布 |
 | [Black Forest Labs](https://bfl.ai/announcements) | 博客 | 每月 | 英文 | FLUX 图像模型官方发布 |
 | [Cerebras Blog](https://www.cerebras.ai/blog) | 博客 | 每月数篇 | 英文 | 晶圆级芯片推理进展 |
+| [Claude Code 官方文档](https://code.claude.com/docs/en/overview) | 官方文档 | 每周 | 英文 | Anthropic 终端 AI 编程代理 Claude Code 官方工程化与工作流指南 |
 | [Cloudflare Blog AI](https://blog.cloudflare.com/tag/ai/) | 博客 | 每天 | 英文 | 边缘推理与 AI 安全实践 |
 | [Cognition Blog](https://cognition.ai/blog) | 博客 | 每月 | 英文 | Devin 编程智能体进展 |
 | [Cohere Blog](https://cohere.com/blog) | 博客 | 每月数篇 | 英文 | 企业级大模型与 RAG 进展 |
@@ -126,6 +128,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [GitHub Changelog](https://github.blog/changelog/) | 博客 | 每天 | 英文 | Copilot 功能上线第一时间 |
 | [Google AI Blog (The Keyword)](https://blog.google/technology/ai/) | 博客 | 几天一更 | 英文 | Google 全线 AI 产品更新集中地 |
 | [Google DeepMind Blog](https://deepmind.google/discover/blog/) | 博客 | 每周 | 英文 | Gemini、AlphaFold 等前沿研究原文 |
+| [Google Gemini & Nano Banana 官方文档](https://ai.google.dev/gemini-api/docs) | 官方文档 | 每周 | 英文 | Google Gemini API 与 Nano Banana 图像生成/编辑官方开发手册 |
 | [Google Research Blog](https://research.google/blog/) | 博客 | 每周 | 英文 | Google 研究院论文与方法解读 |
 | [Groq Blog](https://groq.com/blog) | 博客 | 每月数篇 | 英文 | 高速推理芯片与服务 |
 | [Hugging Face Blog](https://huggingface.co/blog) | 博客 | 几天一更 | 英文 | 开源模型、数据集与教程 |
@@ -143,6 +146,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [NVIDIA Technical Blog](https://developer.nvidia.com/blog/) | 博客 | 每天 | 英文 | CUDA/推理优化等工程干货 |
 | [Ollama Blog](https://ollama.com/blog) | 博客 | 每月 | 英文 | 本地跑大模型的新支持 |
 | [OpenAI News](https://openai.com/news/) | 博客 | 几天一更 | 英文 | ChatGPT/GPT 系列发布第一手出处 |
+| [OpenAI 官方更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | 更新日志 | 每周 | 英文 | ChatGPT 与 OpenAI 产品功能迭代的第一手官方发布说明 |
 | [Replicate Blog](https://replicate.com/blog) | 博客 | 每月数篇 | 英文 | 一键跑开源模型的新玩法 |
 | [Runway News](https://runwayml.com/news) | 博客 | 每月数篇 | 英文 | AI 视频生成头部厂商动态 |
 | [Salesforce AI Research](https://www.salesforce.com/blog/category/ai-research/) | 博客 | 每月 | 英文 | 企业 Agent 研究 |
@@ -161,6 +165,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 |---|---|---|---|---|
 | [Anthropic @AnthropicAI](https://x.com/AnthropicAI) | X账号 | 几乎每天 | 英文 | Anthropic 官方号，新品常先在这里官宣 |
 | [Black Forest Labs @bfl_ai](https://x.com/bfl_ai) | X账号 | 几乎每天 | 英文 | Black Forest Labs 官方号，新品常先在这里官宣 |
+| [Claude Developers @ClaudeDevs](https://x.com/ClaudeDevs) | X账号 | 几乎每天 | 英文 | Anthropic 开发者官方号，Claude API / Claude Code / MCP 更新首发 |
 | [Cohere @cohere](https://x.com/cohere) | X账号 | 几乎每天 | 英文 | Cohere 官方号，新品常先在这里官宣 |
 | [Cursor @cursor_ai](https://x.com/cursor_ai) | X账号 | 几乎每天 | 英文 | Cursor 官方号，新品常先在这里官宣 |
 | [DeepSeek @deepseek_ai](https://x.com/deepseek_ai) | X账号 | 几乎每天 | 英文 | DeepSeek 官方号，新品常先在这里官宣 |
@@ -175,11 +180,13 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [LangChain @LangChain](https://x.com/LangChain) | X账号 | 几乎每天 | 英文 | LangChain 官方号，新品常先在这里官宣 |
 | [LM Studio @lmstudio](https://x.com/lmstudio) | X账号 | 几乎每天 | 英文 | LM Studio 官方号，新品常先在这里官宣 |
 | [Luma @LumaLabsAI](https://x.com/LumaLabsAI) | X账号 | 几乎每天 | 英文 | Luma 官方号，新品常先在这里官宣 |
+| [Midjourney @midjourney](https://x.com/midjourney) | X账号 | 每周 | 英文 | Midjourney 官方号，V9 等图像模型更新与福利常在此首发 |
 | [MiniMax @MiniMax_AI](https://x.com/MiniMax_AI) | X账号 | 几乎每天 | 英文 | MiniMax 官方号，新品常先在这里官宣 |
 | [Mistral @MistralAI](https://x.com/MistralAI) | X账号 | 几乎每天 | 英文 | Mistral 官方号，新品常先在这里官宣 |
 | [NVIDIA AI @NVIDIAAI](https://x.com/NVIDIAAI) | X账号 | 几乎每天 | 英文 | NVIDIA AI 官方号，新品常先在这里官宣 |
 | [Ollama @ollama](https://x.com/ollama) | X账号 | 几乎每天 | 英文 | Ollama 官方号，新品常先在这里官宣 |
 | [OpenAI @OpenAI](https://x.com/OpenAI) | X账号 | 几乎每天 | 英文 | OpenAI 官方号，新品常先在这里官宣 |
+| [OpenCode @opencode](https://x.com/opencode) | X账号 | 几乎每天 | 英文 | 开源 AI 编程终端 OpenCode 官方号，一线开发生态更新 |
 | [Perplexity @perplexity_ai](https://x.com/perplexity_ai) | X账号 | 几乎每天 | 英文 | Perplexity 官方号，新品常先在这里官宣 |
 | [Pika @pika_labs](https://x.com/pika_labs) | X账号 | 几乎每天 | 英文 | Pika 官方号，新品常先在这里官宣 |
 | [Runway @runwayml](https://x.com/runwayml) | X账号 | 几乎每天 | 英文 | Runway 官方号，新品常先在这里官宣 |
@@ -293,6 +300,8 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 
 | 名称 Name | 类型 Type | 更新频率 Frequency | 语言 Lang | 为什么值得看 Why |
 |---|---|---|---|---|
+| [Chatbot Arena (LMArena)](https://arena.ai/) | 评测榜 | 每天 | 英文 | 全球大模型盲测真实口碑排行，新模型发布后第一时间看实战表现 |
+| [GitHub 爆火 AI 开源热榜](https://github.com/trending) | 榜单 | 每天 | 英文 | 追踪近期破圈的 AI/Agent/MCP 开源新项目，剔除个人微调与合集水货 |
 | [HelloGitHub](https://hellogithub.com/) | 仓库 | 每月 | 中文 | 中文开源项目月刊 |
 | [Hugging Face Models Trending](https://huggingface.co/models?sort=trending) | 仓库 | 每天 | 英文 | 最热开源模型 |
 | [Hugging Face Spaces Trending](https://huggingface.co/spaces?sort=trending) | 仓库 | 每天 | 英文 | 可直接试玩的模型 Demo |
@@ -317,7 +326,9 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [r/OpenAI](https://www.reddit.com/r/OpenAI/) | 社区 | 实时 | 英文 | OpenAI 用户社区 |
 | [Techmeme](https://www.techmeme.com/) | 社区 | 实时 | 英文 | 科技头条自动聚合 |
 | [V2EX](https://www.v2ex.com/) | 社区 | 实时 | 中文 | 中文开发者社区 |
+| [橘鸦 AI 早报 (Juya AI Daily)](https://daily.juya.uk/) | 早报/RSS | 每天 | 中文 | 高信噪比中文 AI 日报，高频追踪大厂一线 X 官宣与开源项目 |
 | [知一刻](https://zhiyike.cn/) | 社区 | 每天 | 中文 | AI 资讯一事一卡，官方源优先合成 |
+| [知一刻 · 完整图文 RSS](https://zhiyike.cn/rss.xml) | RSS | 每15分钟 | 中文 | 知一刻已核实 AI 新闻全文图文订阅源，含封面图、核心要点与原始出处 |
 
 > 懒得自己刷？[直接看知一刻](https://zhiyike.cn) · Too busy to scroll? [Just read Zhiyike](https://zhiyike.cn)
 

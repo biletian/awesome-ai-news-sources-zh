@@ -175,3 +175,13 @@ X 账号,Sam Altman（OpenAI CEO） @sama,https://x.com/sama,X账号,英文,每�
 X 账号,Suno @suno,https://x.com/suno,X账号,英文,几乎每天,Suno 官方号，新品常先在这里官宣
 X 账号,Thibault Sottiaux（OpenAI Codex） @thsottiaux,https://x.com/thsottiaux,X账号,英文,每天,Thibault Sottiaux 本人动态与行业判断
 X 账号,Together AI @togethercompute,https://x.com/togethercompute,X账号,英文,几乎每天,Together AI 官方号，新品常先在这里官宣
+开源/工具,GitHub 爆火 AI 开源热榜,https://github.com/trending,榜单,英文,每天,追踪近期破圈的 AI/Agent/MCP 开源新项目，剔除个人微调与合集水货
+开源/工具,Chatbot Arena (LMArena),https://arena.ai/,评测榜,英文,每天,全球大模型盲测真实口碑排行，新模型发布后第一时间看实战表现
+官方博客/模型厂商,OpenAI 官方更新日志,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,更新日志,英文,每周,ChatGPT 与 OpenAI 产品功能迭代的第一手官方发布说明
+官方博客/模型厂商,Claude Code 官方文档,https://code.claude.com/docs/en/overview,官方文档,英文,每周,Anthropic 终端 AI 编程代理 Claude Code 官方工程化与工作流指南
+官方博客/模型厂商,Google Gemini & Nano Banana 官方文档,https://ai.google.dev/gemini-api/docs,官方文档,英文,每周,Google Gemini API 与 Nano Banana 图像生成/编辑官方开发手册
+X 账号,Midjourney @midjourney,https://x.com/midjourney,X账号,英文,每周,Midjourney 官方号，V9 等图像模型更新与福利常在此首发
+X 账号,Claude Developers @ClaudeDevs,https://x.com/ClaudeDevs,X账号,英文,几乎每天,Anthropic 开发者官方号，Claude API / Claude Code / MCP 更新首发
+X 账号,OpenCode @opencode,https://x.com/opencode,X账号,英文,几乎每天,开源 AI 编程终端 OpenCode 官方号，一线开发生态更新
+社区聚合,橘鸦 AI 早报 (Juya AI Daily),https://daily.juya.uk/,早报/RSS,中文,每天,高信噪比中文 AI 日报，高频追踪大厂一线 X 官宣与开源项目
+社区聚合,知一刻 · 完整图文 RSS,https://zhiyike.cn/rss.xml,RSS,中文,每15分钟,知一刻已核实 AI 新闻全文图文订阅源，含封面图、核心要点与原始出处
