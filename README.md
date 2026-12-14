@@ -35,6 +35,12 @@ A curated directory of **176+ high-signal AI news sources** worth reading every 
 
 > **AI 资讯，一事一卡 · 为个人判断服务，不制造热点** → **[zhiyike.cn](https://zhiyike.cn)**
 
+<p align="center">
+  <a href="https://biletian.github.io/zhiyike-connect/film/"><img src="https://biletian.github.io/zhiyike-connect/film/cover.jpg" alt="播放知一刻 60 秒宣传片《咖啡还热着》" width="100%"></a>
+  <br>
+  <a href="https://biletian.github.io/zhiyike-connect/film/">观看知一刻宣传片《咖啡还热着》 · Watch the 60-second film</a>
+</p>
+
 <table>
   <tr>
     <td width="50%">
