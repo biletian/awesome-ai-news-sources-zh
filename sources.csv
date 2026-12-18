@@ -185,3 +185,10 @@ X 账号,Claude Developers @ClaudeDevs,https://x.com/ClaudeDevs,X账号,英文,�
 X 账号,OpenCode @opencode,https://x.com/opencode,X账号,英文,几乎每天,开源 AI 编程终端 OpenCode 官方号，一线开发生态更新
 社区聚合,橘鸦 AI 早报 (Juya AI Daily),https://daily.juya.uk/,早报/RSS,中文,每天,高信噪比中文 AI 日报，高频追踪大厂一线 X 官宣与开源项目
 社区聚合,知一刻 · 完整图文 RSS,https://zhiyike.cn/rss.xml,RSS,中文,每15分钟,知一刻已核实 AI 新闻全文图文订阅源，含封面图、核心要点与原始出处
+官方博客/模型厂商,OpenAI Developers Changelog,https://developers.openai.com/changelog,更新日志,英文,每周,OpenAI API 新接口、模型与定价变更的第一手开发者日志
+官方博客/模型厂商,Thinking Machines Lab Blog,https://thinkingmachines.ai/blog/,博客,英文,不定期,前 OpenAI CTO Mira Murati 创立的前沿 AI 实验室官方研究博客
+开源/工具,Claude Code Releases,https://github.com/anthropics/claude-code/releases,仓库,英文,每周,Anthropic 终端 AI 编程代理 Claude Code 官方版本发布记录
+开源/工具,OpenAI Codex Releases,https://github.com/openai/codex/releases,仓库,英文,每周,OpenAI 开源终端编程代理 Codex CLI 官方版本发布记录
+开源/工具,Gemini CLI Releases,https://github.com/google-gemini/gemini-cli/releases,仓库,英文,每周,Google 开源终端代理 Gemini CLI 官方版本发布记录
+开源/工具,OpenCode Releases,https://github.com/anomalyco/opencode/releases,仓库,英文,每周,热门开源 AI 编程终端 OpenCode 官方版本发布记录
+播客/视频,知一刻早咖啡,https://zhiyike.cn/podcast.xml,播客,中文,工作日早08:20,知一刻出品的每日 AI 科技早报播客（5 条硬核短讯 + 1 个轻解读，支持苹果播客/小宇宙订阅）

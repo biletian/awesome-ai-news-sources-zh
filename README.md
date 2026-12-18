@@ -9,7 +9,7 @@
 
 <p align="center">
 <!-- BADGE:START -->
-[![sources](https://img.shields.io/badge/sources-186-2ea44f)](#信源--sources)
+[![sources](https://img.shields.io/badge/sources-193-2ea44f)](#信源--sources)
 <!-- BADGE:END -->
   <a href="https://zhiyike.cn/"><img src="https://img.shields.io/badge/Live_Desk-zhiyike.cn-C8252C?style=flat-square" alt="zhiyike.cn"></a>
   <a href="https://github.com/biletian/zhiyike-connect"><img src="https://img.shields.io/badge/MCP_Server-zhiyike--connect-16171C?style=flat-square" alt="zhiyike-connect"></a>
@@ -22,12 +22,12 @@
 
 ---
 
-精选值得每天读的 **186+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
+精选值得每天读的 **193+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
 
 > 这些信源我们每天都在读，经核实与 72 小时跨天去重后合成为 **「一事一卡」** → **[zhiyike.cn](https://zhiyike.cn)**
 
 <a id="english"></a>
-A curated directory of **186+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
+A curated directory of **193+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
 
 > We read these sources daily and synthesize verified events into **one card per event** → **[zhiyike.cn](https://zhiyike.cn)**
 
@@ -63,22 +63,23 @@ A curated directory of **186+ high-signal AI news sources** worth reading every 
 <!-- OVERVIEW:START -->
 | 分类 Category | 源数量 Sources |
 |---|---|
-| 官方博客/模型厂商 · Official blogs & labs | 50 |
+| 官方博客/模型厂商 · Official blogs & labs | 52 |
 | X 账号 · X accounts | 31 |
 | 中文媒体 · Chinese media | 21 |
 | 英文媒体 · English media | 22 |
 | Newsletter · Newsletters | 19 |
 | 研究/论文 · Research & papers | 9 |
-| 开源/工具 · Open source & tools | 11 |
+| 开源/工具 · Open source & tools | 15 |
 | 社区聚合 · Communities & aggregators | 11 |
-| 播客/视频 · Podcasts & video | 6 |
+| 播客/视频 · Podcasts & video | 7 |
 | 政策监管 · Policy & regulation | 6 |
-| **合计 Total** | **186** |
+| **合计 Total** | **193** |
 <!-- OVERVIEW:END -->
 
 ## 直接订阅 · Subscribe
 
 - **RSS（完整图文版 · Full-text with covers & bullet takeaways）:** <https://zhiyike.cn/rss.xml>
+- **播客 RSS（《知一刻早咖啡》工作日早 08:20 更新 · Daily AI Podcast）:** <https://zhiyike.cn/podcast.xml>
 - **官方文档库（8 家大厂 · 11 册完整双语手册 · Official Docs Library）:** <https://zhiyike.cn/>
 - **MCP:** `https://zhiyike.cn/mcp` · Streamable HTTP · 只读、免 API key / read-only, no API key
 
@@ -145,12 +146,14 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [NVIDIA Newsroom](https://nvidianews.nvidia.com/) | 博客 | 每周 | 英文 | 英伟达正式新闻稿 |
 | [NVIDIA Technical Blog](https://developer.nvidia.com/blog/) | 博客 | 每天 | 英文 | CUDA/推理优化等工程干货 |
 | [Ollama Blog](https://ollama.com/blog) | 博客 | 每月 | 英文 | 本地跑大模型的新支持 |
+| [OpenAI Developers Changelog](https://developers.openai.com/changelog) | 更新日志 | 每周 | 英文 | OpenAI API 新接口、模型与定价变更的第一手开发者日志 |
 | [OpenAI News](https://openai.com/news/) | 博客 | 几天一更 | 英文 | ChatGPT/GPT 系列发布第一手出处 |
 | [OpenAI 官方更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | 更新日志 | 每周 | 英文 | ChatGPT 与 OpenAI 产品功能迭代的第一手官方发布说明 |
 | [Replicate Blog](https://replicate.com/blog) | 博客 | 每月数篇 | 英文 | 一键跑开源模型的新玩法 |
 | [Runway News](https://runwayml.com/news) | 博客 | 每月数篇 | 英文 | AI 视频生成头部厂商动态 |
 | [Salesforce AI Research](https://www.salesforce.com/blog/category/ai-research/) | 博客 | 每月 | 英文 | 企业 Agent 研究 |
 | [Suno Blog](https://suno.com/blog) | 博客 | 每月 | 英文 | AI 音乐生成产品更新 |
+| [Thinking Machines Lab Blog](https://thinkingmachines.ai/blog/) | 博客 | 不定期 | 英文 | 前 OpenAI CTO Mira Murati 创立的前沿 AI 实验室官方研究博客 |
 | [Together AI Blog](https://www.together.ai/blog) | 博客 | 每周 | 英文 | 开源模型推理与训练平台动态 |
 | [Vercel Blog](https://vercel.com/blog) | 博客 | 每周 | 英文 | v0 与 AI SDK 更新 |
 | [xAI API 文档更新](https://docs.x.ai/docs/release-notes) | 博客 | 每周 | 英文 | Grok API 新功能落地记录 |
@@ -301,12 +304,16 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | 名称 Name | 类型 Type | 更新频率 Frequency | 语言 Lang | 为什么值得看 Why |
 |---|---|---|---|---|
 | [Chatbot Arena (LMArena)](https://arena.ai/) | 评测榜 | 每天 | 英文 | 全球大模型盲测真实口碑排行，新模型发布后第一时间看实战表现 |
+| [Claude Code Releases](https://github.com/anthropics/claude-code/releases) | 仓库 | 每周 | 英文 | Anthropic 终端 AI 编程代理 Claude Code 官方版本发布记录 |
+| [Gemini CLI Releases](https://github.com/google-gemini/gemini-cli/releases) | 仓库 | 每周 | 英文 | Google 开源终端代理 Gemini CLI 官方版本发布记录 |
 | [GitHub 爆火 AI 开源热榜](https://github.com/trending) | 榜单 | 每天 | 英文 | 追踪近期破圈的 AI/Agent/MCP 开源新项目，剔除个人微调与合集水货 |
 | [HelloGitHub](https://hellogithub.com/) | 仓库 | 每月 | 中文 | 中文开源项目月刊 |
 | [Hugging Face Models Trending](https://huggingface.co/models?sort=trending) | 仓库 | 每天 | 英文 | 最热开源模型 |
 | [Hugging Face Spaces Trending](https://huggingface.co/spaces?sort=trending) | 仓库 | 每天 | 英文 | 可直接试玩的模型 Demo |
 | [llama.cpp Releases](https://github.com/ggml-org/llama.cpp/releases) | 仓库 | 每天 | 英文 | 本地推理新模型支持 |
 | [Ollama Releases](https://github.com/ollama/ollama/releases) | 仓库 | 每周 | 英文 | 本地模型新支持 |
+| [OpenAI Codex Releases](https://github.com/openai/codex/releases) | 仓库 | 每周 | 英文 | OpenAI 开源终端编程代理 Codex CLI 官方版本发布记录 |
+| [OpenCode Releases](https://github.com/anomalyco/opencode/releases) | 仓库 | 每周 | 英文 | 热门开源 AI 编程终端 OpenCode 官方版本发布记录 |
 | [OpenRouter 模型列表](https://openrouter.ai/models) | 仓库 | 每天 | 英文 | 新模型上架与价格对比 |
 | [Product Hunt AI](https://www.producthunt.com/topics/artificial-intelligence) | 仓库 | 每天 | 英文 | 新 AI 产品首发地 |
 | [Transformers Releases](https://github.com/huggingface/transformers/releases) | 仓库 | 每周 | 英文 | 新模型架构落地 |
@@ -341,6 +348,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [Lex Fridman Podcast](https://lexfridman.com/podcast/) | 播客 | 每周 | 英文 | 科技大佬深度对话 |
 | [张小珺 商业访谈录](https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962) | 播客 | 每周 | 中文 | 国内 AI 大佬长访谈 |
 | [晚点聊 LateTalk](https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55) | 播客 | 每周 | 中文 | 国内 AI 创业者访谈 |
+| [知一刻早咖啡](https://zhiyike.cn/podcast.xml) | 播客 | 工作日早08:20 | 中文 | 知一刻出品的每日 AI 科技早报播客（5 条硬核短讯 + 1 个轻解读，支持苹果播客/小宇宙订阅） |
 | [硅谷101](https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc) | 播客 | 每周 | 中文 | 硅谷科技与 AI 深度 |
 
 > 懒得自己刷？[直接看知一刻](https://zhiyike.cn) · Too busy to scroll? [Just read Zhiyike](https://zhiyike.cn)
