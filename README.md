@@ -9,7 +9,7 @@
 
 <p align="center">
 <!-- BADGE:START -->
-[![sources](https://img.shields.io/badge/sources-193-2ea44f)](#信源--sources)
+[![sources](https://img.shields.io/badge/sources-194-2ea44f)](#信源--sources)
 <!-- BADGE:END -->
   <a href="https://zhiyike.cn/"><img src="https://img.shields.io/badge/Live_Desk-zhiyike.cn-C8252C?style=flat-square" alt="zhiyike.cn"></a>
   <a href="https://github.com/biletian/zhiyike-connect"><img src="https://img.shields.io/badge/MCP_Server-zhiyike--connect-16171C?style=flat-square" alt="zhiyike-connect"></a>
@@ -70,10 +70,10 @@ A curated directory of **193+ high-signal AI news sources** worth reading every 
 | Newsletter · Newsletters | 19 |
 | 研究/论文 · Research & papers | 9 |
 | 开源/工具 · Open source & tools | 15 |
-| 社区聚合 · Communities & aggregators | 11 |
+| 社区聚合 · Communities & aggregators | 12 |
 | 播客/视频 · Podcasts & video | 7 |
 | 政策监管 · Policy & regulation | 6 |
-| **合计 Total** | **193** |
+| **合计 Total** | **194** |
 <!-- OVERVIEW:END -->
 
 ## 直接订阅 · Subscribe
@@ -336,6 +336,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [橘鸦 AI 早报 (Juya AI Daily)](https://daily.juya.uk/) | 早报/RSS | 每天 | 中文 | 高信噪比中文 AI 日报，高频追踪大厂一线 X 官宣与开源项目 |
 | [知一刻](https://zhiyike.cn/) | 社区 | 每天 | 中文 | AI 资讯一事一卡，官方源优先合成 |
 | [知一刻 · 完整图文 RSS](https://zhiyike.cn/rss.xml) | RSS | 每15分钟 | 中文 | 知一刻已核实 AI 新闻全文图文订阅源，含封面图、核心要点与原始出处 |
+| [知微 AI 日报](https://zhidaily.com/) | 早报/RSS | 每天 | 中英 | 每天一期 AI 日报：按事件去重、每条附原文与导读，另有英文版和每周核对的 API 价格指南 |
 
 > 懒得自己刷？[直接看知一刻](https://zhiyike.cn) · Too busy to scroll? [Just read Zhiyike](https://zhiyike.cn)
 
