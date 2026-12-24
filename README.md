@@ -17,23 +17,23 @@
 </p>
 
 <p align="center">
-  <strong>中文</strong> · <a href="#english">English</a> · <a href="#分类速览--overview">分类速览</a> · <a href="#直接订阅--subscribe">直接订阅</a> · <a href="https://zhiyike.cn/">访问知一刻 v4.0 ↗</a>
+  <strong>中文</strong> · <a href="#english">English</a> · <a href="#分类速览--overview">分类速览</a> · <a href="#直接订阅--subscribe">直接订阅</a> · <a href="https://zhiyike.cn/2026/">2026 AI 年度时间轴 ↗</a> · <a href="https://zhiyike.cn/">访问知一刻 v4.4 ↗</a>
 </p>
 
 ---
 
-精选值得每天读的 **193+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
+精选值得每天读的 **195+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
 
-> 这些信源我们每天都在读，经核实与 72 小时跨天去重后合成为 **「一事一卡」** → **[zhiyike.cn](https://zhiyike.cn)**
+> 这些信源我们每天都在读，经核实与 72 小时跨天去重后合成为 **「一事一卡」** → **[zhiyike.cn](https://zhiyike.cn)** ｜ 年度特辑 → **[2026 AI 圈大事件全景时间轴](https://zhiyike.cn/2026/)**
 
 <a id="english"></a>
-A curated directory of **193+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
+A curated directory of **195+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
 
-> We read these sources daily and synthesize verified events into **one card per event** → **[zhiyike.cn](https://zhiyike.cn)**
+> We read these sources daily and synthesize verified events into **one card per event** → **[zhiyike.cn](https://zhiyike.cn)** | Annual Special → **[2026 AI Chronicle Timeline](https://zhiyike.cn/2026/)**
 
-## ✨ 知一刻 v4.0 · Zhiyike Live Desk
+## ✨ 知一刻 v4.4 · Zhiyike Live Desk
 
-> **AI 资讯，一事一卡 · 为个人判断服务，不制造热点** → **[zhiyike.cn](https://zhiyike.cn)**
+> **AI 资讯，一事一卡 · 为个人判断服务，不制造热点** → **[zhiyike.cn](https://zhiyike.cn)** · **[2026 AI 全景时间轴](https://zhiyike.cn/2026/)**
 
 <p align="center">
   <a href="https://biletian.github.io/zhiyike-connect/film/"><img src="https://biletian.github.io/zhiyike-connect/film/cover.jpg?v=110" alt="播放知一刻宣传片《咖啡还热着》（01:50）" width="100%"></a>
