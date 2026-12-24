@@ -9,7 +9,7 @@
 
 <p align="center">
 <!-- BADGE:START -->
-[![sources](https://img.shields.io/badge/sources-195-2ea44f)](#信源--sources)
+[![sources](https://img.shields.io/badge/sources-203-2ea44f)](#信源--sources)
 <!-- BADGE:END -->
   <a href="https://zhiyike.cn/"><img src="https://img.shields.io/badge/Live_Desk-zhiyike.cn-C8252C?style=flat-square" alt="zhiyike.cn"></a>
   <a href="https://github.com/biletian/zhiyike-connect"><img src="https://img.shields.io/badge/MCP_Server-zhiyike--connect-16171C?style=flat-square" alt="zhiyike-connect"></a>
@@ -22,12 +22,12 @@
 
 ---
 
-精选值得每天读的 **195+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
+精选值得每天读的 **200+ 全球 AI 一手资讯信源**：覆盖官方博客与模型厂商、核心人物 X 账号、中英文深度媒体、Newsletter、研究论文、开源工具、社区聚合、播客视频与政策监管。每个源一行：名称、链接、更新频率、语言、以及一句为什么值得看。
 
 > 这些信源我们每天都在读，经核实与 72 小时跨天去重后合成为 **「一事一卡」** → **[zhiyike.cn](https://zhiyike.cn)** ｜ 年度特辑 → **[2026 AI 圈大事件全景时间轴](https://zhiyike.cn/2026/)**
 
 <a id="english"></a>
-A curated directory of **195+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
+A curated directory of **200+ high-signal AI news sources** worth reading every day: official labs & model blogs, key X accounts, Chinese & English media, newsletters, research papers, open-source tools, communities, podcasts, and policy. One line per source with frequency, language, and why it matters.
 
 > We read these sources daily and synthesize verified events into **one card per event** → **[zhiyike.cn](https://zhiyike.cn)** | Annual Special → **[2026 AI Chronicle Timeline](https://zhiyike.cn/2026/)**
 
@@ -63,17 +63,17 @@ A curated directory of **195+ high-signal AI news sources** worth reading every 
 <!-- OVERVIEW:START -->
 | 分类 Category | 源数量 Sources |
 |---|---|
-| 官方博客/模型厂商 · Official blogs & labs | 52 |
+| 官方博客/模型厂商 · Official blogs & labs | 58 |
 | X 账号 · X accounts | 31 |
 | 中文媒体 · Chinese media | 22 |
 | 英文媒体 · English media | 22 |
 | Newsletter · Newsletters | 19 |
 | 研究/论文 · Research & papers | 9 |
-| 开源/工具 · Open source & tools | 15 |
+| 开源/工具 · Open source & tools | 17 |
 | 社区聚合 · Communities & aggregators | 12 |
 | 播客/视频 · Podcasts & video | 7 |
 | 政策监管 · Policy & regulation | 6 |
-| **合计 Total** | **195** |
+| **合计 Total** | **203** |
 <!-- OVERVIEW:END -->
 
 ## 直接订阅 · Subscribe
@@ -134,6 +134,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [Groq Blog](https://groq.com/blog) | 博客 | 每月数篇 | 英文 | 高速推理芯片与服务 |
 | [Hugging Face Blog](https://huggingface.co/blog) | 博客 | 几天一更 | 英文 | 开源模型、数据集与教程 |
 | [IBM Research Blog](https://research.ibm.com/blog) | 博客 | 每周 | 英文 | Granite 模型与研究 |
+| [Kimi 研究博客](https://www.kimi.com/blog/) | 博客 | 每月数篇 | 中英 | 月之暗面 Kimi 系列大模型官方技术博客与首发报告 |
 | [LangChain Blog](https://blog.langchain.com/) | 博客 | 每周 | 英文 | Agent 框架与工程实践 |
 | [LM Studio Blog](https://lmstudio.ai/blog) | 博客 | 每月 | 英文 | 本地模型桌面工具更新 |
 | [Luma AI News](https://lumalabs.ai/news) | 博客 | 每月 | 英文 | 视频/3D 生成模型发布 |
@@ -158,7 +159,12 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [Vercel Blog](https://vercel.com/blog) | 博客 | 每周 | 英文 | v0 与 AI SDK 更新 |
 | [xAI API 文档更新](https://docs.x.ai/docs/release-notes) | 博客 | 每周 | 英文 | Grok API 新功能落地记录 |
 | [xAI News](https://x.ai/news) | 博客 | 每月数篇 | 英文 | Grok 模型官方公告 |
+| [小米 MiMo 官方动态](https://mimo.mi.com/docs/zh-CN/news/latest) | 博客 | 每月数篇 | 中文 | 小米 MiMo 大模型与端云生态官方中文发布动态 |
+| [快手可灵 Kling AI 更新日志](https://kling.ai/release-note/release-history) | 更新日志 | 每月数篇 | 英文 | 快手可灵视频与图像大模型官方版本发布史 |
 | [智谱 BigModel 公告](https://bigmodel.cn/dev/howuse/model) | 博客 | 每月 | 中文 | GLM 系列模型更新 |
+| [爱诗科技 PixVerse News](https://pixverse.ai/en/news) | 博客 | 每月数篇 | 英文 | 爱诗科技 PixVerse 视频生成大模型官方发布与更新 |
+| [腾讯混元 / TokenHub 动态](https://cloud.tencent.com/document/product/1823/130675) | 更新日志 | 每周 | 中文 | 腾讯混元系列大模型官方上新与版本演进动态 |
+| [阶跃星辰开放平台文档与公告](https://platform.stepfun.com/docs/zh/welcome) | 官方文档 | 每周 | 中文 | 阶跃星辰 Step 系列模型与多模态开放平台官方公告与文档 |
 
 > 懒得自己刷？[直接看知一刻](https://zhiyike.cn) · Too busy to scroll? [Just read Zhiyike](https://zhiyike.cn)
 
@@ -311,7 +317,9 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [HelloGitHub](https://hellogithub.com/) | 仓库 | 每月 | 中文 | 中文开源项目月刊 |
 | [Hugging Face Models Trending](https://huggingface.co/models?sort=trending) | 仓库 | 每天 | 英文 | 最热开源模型 |
 | [Hugging Face Spaces Trending](https://huggingface.co/spaces?sort=trending) | 仓库 | 每天 | 英文 | 可直接试玩的模型 Demo |
+| [Kimi Code Releases](https://github.com/MoonshotAI/kimi-code/releases) | 仓库 | 每周 | 英文 | 月之暗面 Kimi Code 编程代理 CLI 与桌面端官方版本发布 |
 | [llama.cpp Releases](https://github.com/ggml-org/llama.cpp/releases) | 仓库 | 每天 | 英文 | 本地推理新模型支持 |
+| [MiMo Code Releases](https://github.com/XiaomiMiMo/MiMo-Code/releases) | 仓库 | 每月数篇 | 英文 | 小米开源 AI 编程终端 MiMo Code 官方版本发布记录 |
 | [Ollama Releases](https://github.com/ollama/ollama/releases) | 仓库 | 每周 | 英文 | 本地模型新支持 |
 | [OpenAI Codex Releases](https://github.com/openai/codex/releases) | 仓库 | 每周 | 英文 | OpenAI 开源终端编程代理 Codex CLI 官方版本发布记录 |
 | [OpenCode Releases](https://github.com/anomalyco/opencode/releases) | 仓库 | 每周 | 英文 | 热门开源 AI 编程终端 OpenCode 官方版本发布记录 |

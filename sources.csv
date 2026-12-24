@@ -194,3 +194,11 @@ X 账号,OpenCode @opencode,https://x.com/opencode,X账号,英文,几乎每天,�
 开源/工具,OpenCode Releases,https://github.com/anomalyco/opencode/releases,仓库,英文,每周,热门开源 AI 编程终端 OpenCode 官方版本发布记录
 播客/视频,知一刻早咖啡,https://zhiyike.cn/podcast.xml,播客,中文,工作日早08:20,知一刻出品的每日 AI 科技早报播客（5 条硬核短讯 + 1 个轻解读，支持苹果播客/小宇宙订阅）
 社区聚合,知微 AI 日报,https://zhidaily.com/,早报/RSS,中英,每天,每天一期 AI 日报：按事件去重、每条附原文与导读，另有英文版和每周核对的 API 价格指南
+官方博客/模型厂商,Kimi 研究博客,https://www.kimi.com/blog/,博客,中英,每月数篇,月之暗面 Kimi 系列大模型官方技术博客与首发报告
+官方博客/模型厂商,快手可灵 Kling AI 更新日志,https://kling.ai/release-note/release-history,更新日志,英文,每月数篇,快手可灵视频与图像大模型官方版本发布史
+官方博客/模型厂商,腾讯混元 / TokenHub 动态,https://cloud.tencent.com/document/product/1823/130675,更新日志,中文,每周,腾讯混元系列大模型官方上新与版本演进动态
+官方博客/模型厂商,小米 MiMo 官方动态,https://mimo.mi.com/docs/zh-CN/news/latest,博客,中文,每月数篇,小米 MiMo 大模型与端云生态官方中文发布动态
+官方博客/模型厂商,阶跃星辰开放平台文档与公告,https://platform.stepfun.com/docs/zh/welcome,官方文档,中文,每周,阶跃星辰 Step 系列模型与多模态开放平台官方公告与文档
+官方博客/模型厂商,爱诗科技 PixVerse News,https://pixverse.ai/en/news,博客,英文,每月数篇,爱诗科技 PixVerse 视频生成大模型官方发布与更新
+开源/工具,Kimi Code Releases,https://github.com/MoonshotAI/kimi-code/releases,仓库,英文,每周,月之暗面 Kimi Code 编程代理 CLI 与桌面端官方版本发布
+开源/工具,MiMo Code Releases,https://github.com/XiaomiMiMo/MiMo-Code/releases,仓库,英文,每月数篇,小米开源 AI 编程终端 MiMo Code 官方版本发布记录
