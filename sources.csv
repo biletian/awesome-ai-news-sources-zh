@@ -194,6 +194,7 @@ X 账号,OpenCode @opencode,https://x.com/opencode,X账号,英文,几乎每天,�
 开源/工具,OpenCode Releases,https://github.com/anomalyco/opencode/releases,仓库,英文,每周,热门开源 AI 编程终端 OpenCode 官方版本发布记录
 播客/视频,知一刻早咖啡,https://zhiyike.cn/podcast.xml,播客,中文,工作日早08:20,知一刻出品的每日 AI 科技早报播客（5 条硬核短讯 + 1 个轻解读，支持苹果播客/小宇宙订阅）
 社区聚合,知微 AI 日报,https://zhidaily.com/,早报/RSS,中英,每天,每天一期 AI 日报：按事件去重、每条附原文与导读，另有英文版和每周核对的 API 价格指南
+社区聚合,The Late Edition,https://lidnight.app/en/intel/,早报/RSS,英/韩/日,每6小时,追踪 Claude Code、Codex CLI、Gemini CLI 与主流 AI 平台官方一手变更、限额与故障，附原文链接、Atom RSS、OPML 与 llms.txt
 官方博客/模型厂商,Kimi 研究博客,https://www.kimi.com/blog/,博客,中英,每月数篇,月之暗面 Kimi 系列大模型官方技术博客与首发报告
 官方博客/模型厂商,快手可灵 Kling AI 更新日志,https://kling.ai/release-note/release-history,更新日志,英文,每月数篇,快手可灵视频与图像大模型官方版本发布史
 官方博客/模型厂商,腾讯混元 / TokenHub 动态,https://cloud.tencent.com/document/product/1823/130675,更新日志,中文,每周,腾讯混元系列大模型官方上新与版本演进动态

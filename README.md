@@ -9,7 +9,7 @@
 
 <p align="center">
 <!-- BADGE:START -->
-[![sources](https://img.shields.io/badge/sources-203-2ea44f)](#信源--sources)
+[![sources](https://img.shields.io/badge/sources-204-2ea44f)](#信源--sources)
 <!-- BADGE:END -->
   <a href="https://zhiyike.cn/"><img src="https://img.shields.io/badge/Live_Desk-zhiyike.cn-C8252C?style=flat-square" alt="zhiyike.cn"></a>
   <a href="https://github.com/biletian/zhiyike-connect"><img src="https://img.shields.io/badge/MCP_Server-zhiyike--connect-16171C?style=flat-square" alt="zhiyike-connect"></a>
@@ -70,10 +70,10 @@ A curated directory of **200+ high-signal AI news sources** worth reading every 
 | Newsletter · Newsletters | 19 |
 | 研究/论文 · Research & papers | 9 |
 | 开源/工具 · Open source & tools | 17 |
-| 社区聚合 · Communities & aggregators | 12 |
+| 社区聚合 · Communities & aggregators | 13 |
 | 播客/视频 · Podcasts & video | 7 |
 | 政策监管 · Policy & regulation | 6 |
-| **合计 Total** | **203** |
+| **合计 Total** | **204** |
 <!-- OVERVIEW:END -->
 
 ## 直接订阅 · Subscribe
@@ -341,6 +341,7 @@ claude mcp add --transport http zhiyike https://zhiyike.cn/mcp
 | [Lobsters AI](https://lobste.rs/t/ai) | 社区 | 每天 | 英文 | 精选技术讨论 |
 | [r/OpenAI](https://www.reddit.com/r/OpenAI/) | 社区 | 实时 | 英文 | OpenAI 用户社区 |
 | [Techmeme](https://www.techmeme.com/) | 社区 | 实时 | 英文 | 科技头条自动聚合 |
+| [The Late Edition](https://lidnight.app/en/intel/) | 早报/RSS | 每6小时 | 英/韩/日 | 追踪 Claude Code、Codex CLI、Gemini CLI 与主流 AI 平台官方一手变更、限额与故障，附原文链接、Atom RSS、OPML 与 llms.txt |
 | [V2EX](https://www.v2ex.com/) | 社区 | 实时 | 中文 | 中文开发者社区 |
 | [橘鸦 AI 早报 (Juya AI Daily)](https://daily.juya.uk/) | 早报/RSS | 每天 | 中文 | 高信噪比中文 AI 日报，高频追踪大厂一线 X 官宣与开源项目 |
 | [知一刻](https://zhiyike.cn/) | 社区 | 每天 | 中文 | AI 资讯一事一卡，官方源优先合成 |
